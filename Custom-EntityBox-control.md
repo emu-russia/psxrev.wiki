@@ -4,7 +4,7 @@ An EntityBox is the key component for all our utilities.
 
 This control is an infinite-sized container which contains various "entities".
 
-Exclusively for the purpose of reverse engineering the set of entities has been chosen to correspond to the main components of the chip architecture:
+Exclusively for the purpose of reverse engineering the set of entities has been chosen to correspond to the main components of the chip/PCB architecture:
 - Wires
 - Vias
 - Standard cells of different classes (Cells)
