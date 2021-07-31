@@ -423,3 +423,6 @@ https://github.com/ogamespec/psxdev/blob/master/docs/wire_recognition.pdf
 The AStar algorithm is used to lay wires.
 
 ![image](https://user-images.githubusercontent.com/5828819/59359508-21b8fd00-8d37-11e9-8b8e-3c8cc1743837.png)
+
+
+Translated with DeepL.
